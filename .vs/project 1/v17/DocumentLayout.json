@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\OneDrive\\Desktop\\full stack road map\\Algorithms \u0026 Problem-Solving \u2013 Level 2\\Rock Paper Scissors game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98E9F5AA-B522-4416-AE6C-D18045361E24}|project 1.vcxproj|C:\\Users\\DELL\\OneDrive\\Desktop\\full stack road map\\Algorithms \u0026 Problem-Solving \u2013 Level 2\\Rock Paper Scissors game\\project 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{98E9F5AA-B522-4416-AE6C-D18045361E24}|project 1.vcxproj|solutionrelative:project 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "project 1.cpp",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\full stack road map\\Algorithms \u0026 Problem-Solving \u2013 Level 2\\Rock Paper Scissors game\\project 1.cpp",
+              "RelativeDocumentMoniker": "project 1.cpp",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\full stack road map\\Algorithms \u0026 Problem-Solving \u2013 Level 2\\Rock Paper Scissors game\\project 1.cpp",
+              "RelativeToolTip": "project 1.cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-27T16:16:11.39Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
